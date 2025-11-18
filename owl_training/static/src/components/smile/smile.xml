@@ -1,0 +1,15 @@
+<templates>
+    <t t-name="smile_face_template" owl="1">
+        <div class="text-center">
+            <img
+                    t-on-click="onClickSmileFace"
+                    t-att-src="state.angry
+                    ? '/owl_training/static/src/img/angry.png'
+                    : '/owl_training/static/src/img/smile.png'"
+                    alt="Smile or Angry Face"
+                    style="max-height: 120px; max-width: 120px;"
+            />
+            <p t-out="'Elapsed: ' + state.seconds + 's'"/>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,16 @@
+<templates>
+    <t t-name="calculator_widget_template" owl="1">
+        <div class="p-3 border rounded text-center" style="width: 200px;">
+            <h5> Simple Calculator</h5>
+            <input type="number"
+                   t-model.number="state.num1"
+                   placeholder="Number 1"
+                   class="form-control mb-2"/>
+            <input type="number"
+                   t-model.number="state.num2"
+                   placeholder="Number 2"
+                   class="form-control mb-2"/>
+            <p><strong>Result:</strong> <t t-esc="result"/></p>
+        </div>
+    </t>
+</templates>

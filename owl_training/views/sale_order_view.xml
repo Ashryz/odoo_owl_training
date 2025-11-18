@@ -6,11 +6,18 @@
         <field name="model">sale.order</field>
         <field name="inherit_id" ref="sale.view_order_form"/>
         <field name="arch" type="xml">
+            <xpath expr="//group[@name='sale_header']" position="inside">
+                <widget name="smileFace"/>
+            </xpath>
             <xpath expr="//notebook//page" position="before">
+                <page name="calculator_page" string="Simple Calculator">
+                    <widget name="calculator"/>
+                </page>
                 <page name="example_page" string="Example">
                     <widget name="example"/>
                 </page>
             </xpath>
+
         </field>
     </record>
 </odoo>

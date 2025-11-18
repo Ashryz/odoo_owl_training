@@ -1,5 +1,14 @@
 <templates>
     <t t-name="owl_training.Child" owl="1">
-       <p><t t-out="props.title"/></p>
+        <p>
+            <t t-out="props.title"/>
+        </p>
+        <h3>Counter: <t t-out="props.counter"/></h3>
+        <ol>
+            <t t-foreach="props.list" t-as="item" t-key="item_index">
+                <li t-out="item"/>
+            </t>
+        </ol>
+        <t t-slot="default"/>
     </t>
 </templates>

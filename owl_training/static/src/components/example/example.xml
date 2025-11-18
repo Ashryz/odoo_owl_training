@@ -1,9 +1,11 @@
 <templates>
     <t t-name="owl_training.Example" owl="1">
         <p>Hello OWL !</p>
-        <button class="btn btn-primary">Click Me</button>
-        <div class="bg-success w-25">
-            <Child title="'Child of Example'"/>
+        <button t-on-dblclick="_onDblClick" t-on-click="_onClick" class="btn btn-primary">Click Me!</button>
+        <div class="w-50 m-2">
+            <Child title="'Child of Example'" list="['tarek','ashry','abdelhamid']" counter="this.state.counter">
+                <span> this is come from slot</span>
+            </Child>
         </div>
     </t>
 </templates>
